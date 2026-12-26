@@ -1,0 +1,17 @@
+{
+ "name": "edge_edgenext",
+ "group": "EDGE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight probe",
+ "metric": "top-1 accuracy (36 classes)",
+ "value": 0.934,
+ "chance": 0.1797,
+ "first10_loss": 2.17435,
+ "last10_loss": 0.12291,
+ "gpu_h": 0.008,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 08:53",
+ "notes": "EdgeNeXt-XS (Maaz et al. 2022); edgenext_x_small.in1k, 2.1 M parameters; ImageNet weights; 1000 steps x 64 crops at 224 px; linear probe on the frozen ImageNet features 0.7988; 26716 / 6699 crops; seed 777"
+}
